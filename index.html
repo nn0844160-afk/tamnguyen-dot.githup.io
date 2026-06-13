@@ -1,68 +1,152 @@
 <!DOCTYPE html>
 <html lang="vi">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>FUJIWA - Nước Ion Kiềm Nhật Bản</title>
-    <link rel="stylesheet" href="style.css">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>FUJIWA - Nước Ion Kiềm Nhật Bản</title>
+
+<link rel="stylesheet" href="style.css">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
 </head>
 <body>
 
 <header>
     <div class="logo">FUJIWA</div>
+
     <nav>
         <a href="#home">Trang chủ</a>
         <a href="#about">Giới thiệu</a>
         <a href="#products">Sản phẩm</a>
+        <a href="#benefits">Lợi ích</a>
         <a href="#contact">Liên hệ</a>
     </nav>
 </header>
 
-<section id="home" class="hero">
-    <h1>FUJIWA - Nước Ion Kiềm Chuẩn Nhật Bản</h1>
-    <p>Vì sức khỏe cộng đồng - Nâng tầm chất lượng cuộc sống.</p>
-    <button onclick="showMessage()">Tìm hiểu thêm</button>
+<section class="hero" id="home">
+    <div class="hero-content">
+        <h1>NƯỚC ION KIỀM FUJIWA</h1>
+        <p>Công nghệ Nhật Bản - Nâng tầm sức khỏe Việt</p>
+
+        <a href="#products" class="btn">
+            Khám phá sản phẩm
+        </a>
+    </div>
 </section>
 
-<section id="about">
-    <h2>Giới thiệu</h2>
-    <p>
-        Fujiwa là thương hiệu nước ion kiềm ứng dụng công nghệ điện giải tiên tiến từ Nhật Bản,
-        mang đến nguồn nước tốt cho sức khỏe và hỗ trợ lối sống lành mạnh.
-    </p>
-</section>
+<section id="about" class="section">
+    <h2>Về Fujiwa</h2>
 
-<section id="products">
-    <h2>Sản phẩm nổi bật</h2>
+    <div class="about-container">
+        <img src="https://images.unsplash.com/photo-1548839140-29a749e1cf4d?w=800"
+        alt="Fujiwa">
 
-    <div class="product-container">
-        <div class="product-card">
-            <h3>Nước Ion Kiềm Fujiwa</h3>
-            <p>Độ pH 8.5 - 9.5, giàu Hydrogen.</p>
-        </div>
+        <div>
+            <p>
+                Fujiwa là thương hiệu nước ion kiềm ứng dụng công nghệ điện giải tiên tiến từ Nhật Bản.
+                Sản phẩm giúp bổ sung khoáng chất tự nhiên, hỗ trợ cân bằng cơ thể và nâng cao chất lượng cuộc sống.
+            </p>
 
-        <div class="product-card">
-            <h3>Máy lọc nước Ion Kiềm</h3>
-            <p>Công nghệ điện giải hiện đại.</p>
-        </div>
-
-        <div class="product-card">
-            <h3>Nước uống đóng chai</h3>
-            <p>Tiện lợi cho cuộc sống năng động.</p>
+            <p>
+                Với sứ mệnh chăm sóc sức khỏe cộng đồng, Fujiwa luôn hướng đến chất lượng và sự bền vững.
+            </p>
         </div>
     </div>
 </section>
 
-<section id="contact">
-    <h2>Liên hệ</h2>
-    <p>Email: info@fujiwa.vn</p>
-    <p>Hotline: 1900 xxxx</p>
+<section id="products" class="section">
+    <h2>Sản phẩm nổi bật</h2>
+
+    <div class="products">
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1561047029-3000c68339ca?w=500">
+            <h3>Nước Ion Kiềm</h3>
+            <p>Giàu Hydrogen và khoáng chất tự nhiên.</p>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1559839734-2b71ea197ec2?w=500">
+            <h3>Máy Lọc Nước</h3>
+            <p>Công nghệ điện giải hiện đại từ Nhật Bản.</p>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1602143407151-7111542de6e8?w=500">
+            <h3>Nước Đóng Chai</h3>
+            <p>Tiện lợi cho cuộc sống năng động.</p>
+        </div>
+
+    </div>
+</section>
+
+<section id="benefits" class="section blue">
+    <h2>Lợi ích nổi bật</h2>
+
+    <div class="benefits">
+
+        <div class="benefit">
+            <i class="fas fa-heart"></i>
+            <h3>Tốt cho sức khỏe</h3>
+        </div>
+
+        <div class="benefit">
+            <i class="fas fa-leaf"></i>
+            <h3>Giàu khoáng chất</h3>
+        </div>
+
+        <div class="benefit">
+            <i class="fas fa-tint"></i>
+            <h3>Hydrogen tự nhiên</h3>
+        </div>
+
+        <div class="benefit">
+            <i class="fas fa-globe"></i>
+            <h3>Công nghệ Nhật Bản</h3>
+        </div>
+
+    </div>
+</section>
+
+<section id="contact" class="section">
+    <h2>Liên hệ với chúng tôi</h2>
+
+    <form class="contact-form">
+
+        <input type="text" placeholder="Họ và tên" required>
+
+        <input type="email" placeholder="Email" required>
+
+        <textarea placeholder="Nội dung liên hệ"></textarea>
+
+        <button type="submit">
+            Gửi thông tin
+        </button>
+
+    </form>
 </section>
 
 <footer>
-    <p>© 2026 FUJIWA Việt Nam. All Rights Reserved.</p>
+    <h3>FUJIWA VIỆT NAM</h3>
+
+    <p>Email: info@fujiwa.vn</p>
+
+    <p>Hotline: 1900 xxxx</p>
+
+    <div class="social">
+        <i class="fab fa-facebook"></i>
+        <i class="fab fa-youtube"></i>
+        <i class="fab fa-instagram"></i>
+    </div>
+
+    <p>© 2026 Fujiwa Việt Nam</p>
 </footer>
 
 <script src="script.js"></script>
+
+</body>
+</html>
 </body>
 </html>
